@@ -3,10 +3,17 @@
 ## Learnings and tutorials
 Here we can share any helpful hints and tutorials we may find
 
-### Flask tutorial on YouTube from user Corey Schafer
-This tutorial seems fairly helpful on understanding how to use Flask from 0: https://www.youtube.com/watch?v=MwZwr5Tvyxo
+### Flask Tutorials
+* This tutorial seems fairly helpful on understanding how to use Flask from 0: https://www.youtube.com/watch?v=MwZwr5Tvyxo
+* Real Python: https://realpython.com/python-web-applications-with-flask-part-i/
 
 ### Deploying Flask app with Firebase
 
 * https://medium.com/firebase-developers/hosting-flask-servers-on-firebase-from-scratch-c97cfb204579
 * https://medium.com/@nschairer/flask-api-authentication-with-firebase-9affc7b64715
+* https://www.youtube.com/watch?v=t5EfITuFD9w
+
+### Deploying Flask app with Heroku
+An alternative to Firebase, but we might want to stick with Firebase just to stick with something we are more familiar with
+* https://realpython.com/flask-by-example-part-1-project-setup/
+* https://realpython.com/flask-by-example-part-1-project-setup/
