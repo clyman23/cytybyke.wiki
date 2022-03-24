@@ -1,16 +1,24 @@
 # Git workflow
 `git status` - see what's up and what branch is checked out
+
 `git checkout develop` - checkout the develop branch
+
 `git pull` - pull the latest changes to a branch from remote (Github)
+
 `git checkout -b <branch-name>` - checkout (create) a new branch named "branch-name"
+
 `git add` - add changed files to be track by git (before committing)
+
 `git commit -m "<MESSAGE>"` - commit added files with a message MESSAGE
+
 `git status` - check that everything is committed/added after `git add` or `git commit -m ...`
 
 `git log --oneline --graph` - visual representation of git history
 
-Pushing changes
+## Pushing changes
+
 `git push -u origin <branch-name>` - Creates remote branch tied to local branch
+
 `git push` - pushes changes to existing remote branch
 
 # Terminal help
