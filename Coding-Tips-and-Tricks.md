@@ -29,5 +29,7 @@ Delete branches once merged.
 
 `git push` - pushes changes to existing remote branch
 
+`git checkout -` - go to most recent branch
+
 # Terminal help
 [TAB] autofills with file names (helpful when you have file names with spaces)
