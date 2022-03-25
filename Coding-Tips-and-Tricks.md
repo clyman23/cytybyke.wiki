@@ -15,6 +15,8 @@
 
 `git log --oneline --graph` - visual representation of git history
 
+`git branch` - to check which branch you're on
+
 ## Pushing changes
 
 `git push -u origin <branch-name>` - Creates remote branch tied to local branch
