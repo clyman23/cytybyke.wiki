@@ -17,6 +17,10 @@
 
 `git branch` - to check which branch you're on
 
+`rm <file name>` - removes file
+
+`git restore <file naae
+
 ## Pushing changes
 
 `git push -u origin <branch-name>` - Creates remote branch tied to local branch
