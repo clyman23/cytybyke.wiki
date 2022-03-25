@@ -21,6 +21,8 @@
 
 `git restore` <file name> - restores file that you removed
 
+Delete branches once merged.
+
 ## Pushing changes
 
 `git push -u origin <branch-name>` - Creates remote branch tied to local branch
