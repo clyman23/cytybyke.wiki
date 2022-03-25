@@ -19,7 +19,7 @@
 
 `rm <file name>` - removes file
 
-`git restore <file naae
+`git restore` <file name> - restores file that you removed
 
 ## Pushing changes
 
