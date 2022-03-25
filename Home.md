@@ -8,6 +8,8 @@ Here we can share any helpful hints and tutorials we may find
 * Real Python: https://realpython.com/python-web-applications-with-flask-part-i/
 * Harvard CS - https://www.youtube.com/watch?v=zdgYw-3tzfI
 
+FLASK_APP=server/src/app.py flask run
+
 ### Deploying Flask app with Firebase
 
 * https://medium.com/firebase-developers/hosting-flask-servers-on-firebase-from-scratch-c97cfb204579
