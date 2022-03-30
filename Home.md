@@ -15,6 +15,7 @@ FLASK_APP=server/src/app.py flask run
 * https://medium.com/firebase-developers/hosting-flask-servers-on-firebase-from-scratch-c97cfb204579
 * https://medium.com/@nschairer/flask-api-authentication-with-firebase-9affc7b64715
 * https://www.youtube.com/watch?v=t5EfITuFD9w
+* https://www.youtube.com/watch?v=s-Ga8c3toVY
 
 ### Deploying Flask app with Heroku
 An alternative to Firebase, but we might want to stick with Firebase just to stick with something we are more familiar with
