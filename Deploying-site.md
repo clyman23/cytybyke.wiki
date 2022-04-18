@@ -8,3 +8,4 @@ The docker image is built based on what exists in the `server/` directory. First
 
 Back in the root directory, we update what is deployed to firebase with: `./node_modules/.bin/firebase deploy --only hosting`
 
+After deploying, can check [logs for Cloud Run](https://console.cloud.google.com/run/detail/us-central1/cytybyke/metrics?project=cytybyke-c917e)
