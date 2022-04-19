@@ -31,5 +31,7 @@ Delete branches once merged.
 
 `git checkout -` - go to most recent branch
 
+`git fetch --prune` - removes deleted branches
+
 # Terminal help
 [TAB] autofills with file names (helpful when you have file names with spaces)
