@@ -25,3 +25,6 @@ FLASK_APP=server/src/app.py flask run
 An alternative to Firebase, but we might want to stick with Firebase just to stick with something we are more familiar with
 * https://realpython.com/flask-by-example-part-1-project-setup/
 * https://realpython.com/flask-by-example-part-1-project-setup/
+
+### Firebase
+* https://firebase.google.com/docs/hosting/manage-cache#using_cookies
