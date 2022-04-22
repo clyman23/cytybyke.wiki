@@ -28,3 +28,7 @@ An alternative to Firebase, but we might want to stick with Firebase just to sti
 
 ### Firebase
 * https://firebase.google.com/docs/hosting/manage-cache#using_cookies
+
+### Firebase - Realtime Database
+* https://firebase.google.com/docs/database/admin/save-data
+* https://firebase.google.com/docs/reference/admin/python/firebase_admin.db
